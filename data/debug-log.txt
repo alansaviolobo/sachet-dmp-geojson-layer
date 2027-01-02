@@ -1,29 +1,29 @@
-[2027-01-01T19:19:02.999Z] Debug logging initialized
-[2027-01-01T19:19:03.000Z] Starting data fetch process
-[2027-01-01T19:19:03.010Z] Starting NRSC data fetch process
-[2027-01-01T19:19:04.049Z] API response status: 200
-[2027-01-01T19:19:04.051Z] Received JSON response: {"alerts":[],"responseMessage":"Success"}...
-[2027-01-01T19:19:04.051Z] Sachet data cached successfully!
-[2027-01-01T19:19:05.254Z] NRSC API response status: 200
-[2027-01-01T19:19:05.688Z] Received NRSC data with keys: ffAlerts, cloudBurst, currentWeather, IMDAlerts, IMDAlerts2Centroids, news, earthquake, cwc, avalanche, avalancheCentroid, getCurrentsLatestGeo, coastalCurrentsCentroids, tsunamiAlerts, swellSurgeCentroids, highWavesCentroids, swellSurgeALerts, highWaveAlerts, imdSeaPortWarnings, cycloneNew_ctp, cycloneNew_ctl, latestFlood
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'ffAlerts'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'cloudBurst'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'currentWeather'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'IMDAlerts'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'IMDAlerts2Centroids'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'news'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'earthquake'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'cwc'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'avalanche'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'avalancheCentroid'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'getCurrentsLatestGeo'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'coastalCurrentsCentroids'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'tsunamiAlerts'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'swellSurgeCentroids'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'highWavesCentroids'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'swellSurgeALerts'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'highWaveAlerts'
-[2027-01-01T19:19:05.689Z] No active alerts for target districts in 'imdSeaPortWarnings'
-[2027-01-01T19:19:05.689Z] Skipping key 'cycloneNew_ctp': No valid FeatureCollection found.
-[2027-01-01T19:19:05.689Z] Skipping key 'cycloneNew_ctl': No valid FeatureCollection found.
-[2027-01-01T19:19:05.689Z] Skipping key 'latestFlood': No valid FeatureCollection found.
+[2027-01-02T00:58:05.342Z] Debug logging initialized
+[2027-01-02T00:58:05.342Z] Starting data fetch process
+[2027-01-02T00:58:05.350Z] Starting NRSC data fetch process
+[2027-01-02T00:58:06.566Z] API response status: 200
+[2027-01-02T00:58:06.567Z] Received JSON response: {"alerts":[],"responseMessage":"Success"}...
+[2027-01-02T00:58:06.567Z] Sachet data cached successfully!
+[2027-01-02T00:58:09.153Z] NRSC API response status: 200
+[2027-01-02T00:58:09.363Z] Received NRSC data with keys: ffAlerts, cloudBurst, currentWeather, IMDAlerts, IMDAlerts2Centroids, news, earthquake, cwc, avalanche, avalancheCentroid, getCurrentsLatestGeo, coastalCurrentsCentroids, tsunamiAlerts, swellSurgeCentroids, highWavesCentroids, swellSurgeALerts, highWaveAlerts, imdSeaPortWarnings, cycloneNew_ctp, cycloneNew_ctl, latestFlood
+[2027-01-02T00:58:09.363Z] No active alerts for target districts in 'ffAlerts'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'cloudBurst'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'currentWeather'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'IMDAlerts'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'IMDAlerts2Centroids'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'news'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'earthquake'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'cwc'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'avalanche'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'avalancheCentroid'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'getCurrentsLatestGeo'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'coastalCurrentsCentroids'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'tsunamiAlerts'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'swellSurgeCentroids'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'highWavesCentroids'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'swellSurgeALerts'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'highWaveAlerts'
+[2027-01-02T00:58:09.364Z] No active alerts for target districts in 'imdSeaPortWarnings'
+[2027-01-02T00:58:09.364Z] Skipping key 'cycloneNew_ctp': No valid FeatureCollection found.
+[2027-01-02T00:58:09.364Z] Skipping key 'cycloneNew_ctl': No valid FeatureCollection found.
+[2027-01-02T00:58:09.364Z] Skipping key 'latestFlood': No valid FeatureCollection found.
